@@ -1,0 +1,6 @@
+{
+    "input_file": "C:\Users\HP\Desktop\MP_16s_blast\Mycoplasmoides pneumoniae_16s_blast.txt",
+    "max_seq_length": 5000,
+    "filter_keywords": ["synthetic", " partial"],
+    "fasta_line_width": 80
+}
